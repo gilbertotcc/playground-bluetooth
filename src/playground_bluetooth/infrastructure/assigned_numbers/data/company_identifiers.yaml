@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x1157
+    name: 'Springs Window Fashions, LLC'
+
+  - value: 0x1156
+    name: 'Dongguan Edifier Esports Technology Co., Ltd.'
+
+  - value: 0x1155
+    name: 'Atlas Technologies Limited'
+
+  - value: 0x1154
+    name: 'Shenzhen Jusi Artificial Intelligence Technology Co., Ltd'
+
   - value: 0x1153
     name: 'Humax'
 
