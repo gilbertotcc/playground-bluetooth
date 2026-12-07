@@ -1,5 +1,23 @@
 company_identifiers:
 
+  - value: 0x1159
+    name: 'Unmatched'
+
+  - value: 0x1158
+    name: 'Rosenberger Hochfrequenztechnik GmbH & Co. KG'
+
+  - value: 0x1157
+    name: 'Springs Window Fashions, LLC'
+
+  - value: 0x1156
+    name: 'Dongguan Edifier Esports Technology Co., Ltd.'
+
+  - value: 0x1155
+    name: 'Atlas Technologies Limited'
+
+  - value: 0x1154
+    name: 'Shenzhen Jusi Artificial Intelligence Technology Co., Ltd'
+
   - value: 0x1153
     name: 'Humax'
 
@@ -2848,7 +2866,7 @@ company_identifiers:
     name: 'MIYAKAWA ELECTRIC WORKS LTD.'
 
   - value: 0x0D28
-    name: 'FUJITSU COMPONENT LIMITED'
+    name: 'Meiko Electronic Components Co., Ltd.'
 
   - value: 0x0D27
     name: 'velocitux'
