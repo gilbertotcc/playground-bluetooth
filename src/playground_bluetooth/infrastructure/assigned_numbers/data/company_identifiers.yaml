@@ -1,5 +1,17 @@
 company_identifiers:
 
+  - value: 0x115D
+    name: 'livetec Engineering office GmbH'
+
+  - value: 0x115C
+    name: 'Onera B.V.'
+
+  - value: 0x115B
+    name: 'Mijo Connected, Inc.'
+
+  - value: 0x115A
+    name: 'Shanghai Landing Site Information Technology Co., Ltd.'
+
   - value: 0x1159
     name: 'Unmatched'
 
@@ -450,9 +462,6 @@ company_identifiers:
   - value: 0x10C4
     name: 'OPICA GmbH'
 
-  - value: 0x10C3
-    name: 'TECH FASS s.r.o.'
-
   - value: 0x10C2
     name: 'SainStore Technology Co., Ltd.'
 
@@ -542,9 +551,6 @@ company_identifiers:
 
   - value: 0x10A5
     name: 'Cebreo Medical A/S'
-
-  - value: 0x10A4
-    name: 'RAPIDISE TECHNOLOGY PRIVATE LIMITED'
 
   - value: 0x10A3
     name: 'BQT Solutions (NZ) Limited'
@@ -1311,9 +1317,6 @@ company_identifiers:
   - value: 0x0F43
     name: '12mm Health Technology (Hainan) Co., Ltd.'
 
-  - value: 0x0F42
-    name: 'LINKEDCHIP TECHNOLOGY INC'
-
   - value: 0x0F41
     name: 'BONX INC.'
 
@@ -1482,9 +1485,6 @@ company_identifiers:
   - value: 0x0F0A
     name: 'LION GROUP, INC.'
 
-  - value: 0x0F09
-    name: 'ANC CHINA LIMITED'
-
   - value: 0x0F08
     name: 'Lezyne USA Inc.'
 
@@ -1532,9 +1532,6 @@ company_identifiers:
 
   - value: 0x0EF9
     name: 'Aseptico, Inc.'
-
-  - value: 0x0EF8
-    name: 'IoT Solutions Malta Limited'
 
   - value: 0x0EF7
     name: 'Trackonomy Systems, Inc.'
@@ -1947,9 +1944,6 @@ company_identifiers:
   - value: 0x0E65
     name: 'Daikin Industries, LTD'
 
-  - value: 0x0E64
-    name: 'HuiTong intelligence Company Limited'
-
   - value: 0x0E63
     name: 'LAST LOCK INC.'
 
@@ -2334,9 +2328,6 @@ company_identifiers:
   - value: 0x0DE2
     name: 'TAMADIC Co., Ltd.'
 
-  - value: 0x0DE1
-    name: 'Outshiny India Private Limited'
-
   - value: 0x0DE0
     name: 'KNOG PTY. LTD.'
 
@@ -2699,9 +2690,6 @@ company_identifiers:
 
   - value: 0x0D63
     name: 'SKF France'
-
-  - value: 0x0D62
-    name: 'MEBSTER s.r.o.'
 
   - value: 0x0D61
     name: 'F.I.P. FORMATURA INIEZIONE POLIMERI - S.P.A.'
@@ -4109,9 +4097,6 @@ company_identifiers:
 
   - value: 0x0B6C
     name: 'Sensitech, Inc.'
-
-  - value: 0x0B6B
-    name: 'Samsara Networks, Inc'
 
   - value: 0x0B6A
     name: 'Dymo'
