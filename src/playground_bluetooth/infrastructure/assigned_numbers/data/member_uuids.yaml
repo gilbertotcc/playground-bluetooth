@@ -226,8 +226,6 @@ uuids:
    name: Mobiquity Networks Inc
  - uuid: 0xFE9C
    name: "GSI Laboratories, Inc."
- - uuid: 0xFE9B
-   name: "Samsara Networks, Inc"
  - uuid: 0xFE9A
    name: Estimote
  - uuid: 0xFE99
@@ -1092,10 +1090,6 @@ uuids:
    name: TKH Security B.V.
  - uuid: 0xFCE6
    name: Guard RFID Solutions Inc.
- - uuid: 0xFCE5
-   name: "Samsara Networks, Inc"
- - uuid: 0xFCE4
-   name: "Samsara Networks, Inc"
  - uuid: 0xFCE3
    name: "Smith & Nephew Medical Limited"
  - uuid: 0xFCE2
@@ -1276,10 +1270,6 @@ uuids:
    name: Intel Corporation
  - uuid: 0xFC88
    name: CCC del Uruguay
- - uuid: 0xFC87
-   name: "Samsara Networks, Inc"
- - uuid: 0xFC86
-   name: "Samsara Networks, Inc"
  - uuid: 0xFC85
    name: "Zhejiang Huanfu Technology Co., LTD"
  - uuid: 0xFC84
@@ -1302,8 +1292,6 @@ uuids:
    name: "Motorola Mobility, LLC"
  - uuid: 0xFC7B
    name: "Testo SE & Co. KGaA"
- - uuid: 0xFC7A
-   name: Outshiny India Private Limited
  - uuid: 0xFC79
    name: LG Electronics Inc.
  - uuid: 0xFC78
@@ -1496,3 +1484,9 @@ uuids:
    name: "Hitachi Industrial Equipment Systems Co.,Ltd."
  - uuid: 0xFC19
    name: "Shenzhen Deltron Intelligent Innovation Technology Co., Ltd."
+ - uuid: 0xFC18
+   name: Apple Inc.
+ - uuid: 0xFC17
+   name: Spotify Europe Ab
+ - uuid: 0xFC16
+   name: Onera B.V.
