@@ -1490,3 +1490,9 @@ uuids:
    name: Spotify Europe Ab
  - uuid: 0xFC16
    name: Onera B.V.
+ - uuid: 0xFC15
+   name: SpartanLync Technologies Corp.
+ - uuid: 0xFC14
+   name: Senti Technologies Private Limited
+ - uuid: 0xFC13
+   name: OpenBikeControl UG
