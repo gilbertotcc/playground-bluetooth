@@ -1,5 +1,14 @@
 company_identifiers:
 
+  - value: 0x1160
+    name: 'ĀMUA INNOVATION LIMITED'
+
+  - value: 0x115F
+    name: 'ATCOR MEDICAL PTY LTD'
+
+  - value: 0x115E
+    name: 'Nirva Labs, Inc.'
+
   - value: 0x115D
     name: 'livetec Engineering office GmbH'
 
